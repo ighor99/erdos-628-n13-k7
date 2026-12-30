@@ -1,0 +1,53 @@
+{
+ "pillar_1_controls": {
+  "K7_dc_detected": true,
+  "K7_minus_e_chi": 6,
+  "G_disc_n13_chi": 7,
+  "G_disc_phi": 6,
+  "G_disc_split_witness": [
+   0,
+   2
+  ],
+  "G_k4_n13_chi": 6,
+  "G_k4_phi": 7,
+  "G_k4_greedy_lb": 7,
+  "status": "PASS"
+ },
+ "pillar_2_cross_validation": {
+  "checked_graphs": 900,
+  "edge_buckets": [
+   13,
+   15,
+   18,
+   21,
+   24,
+   26
+  ],
+  "k4_graphs_checked": 0,
+  "greedy_lb7_verified": 155,
+  "chi7_witnesses_verified": 249,
+  "disagreements": 0,
+  "status": "PASS"
+ },
+ "pillar_3_universe": {
+  "e_le_12_trees": 802,
+  "e_le_12_with_triangle": 0,
+  "e_ge_27_graphs": 0,
+  "ciclo6_total_graphs": 68530816,
+  "ciclo6_phi6_exact": 6745115,
+  "ciclo6_workers_complete": true,
+  "status": "PASS"
+ },
+ "pillar_4_n12_k7": {
+  "n": 12,
+  "k": 7,
+  "total_graphs": 19295,
+  "with_triangle": 12021,
+  "chi7_graphs": 448,
+  "dc_survivors": 0,
+  "secs": 20.33,
+  "status": "PASS"
+ },
+ "total_secs": 189.39,
+ "overall": "ALL_PASS"
+}
